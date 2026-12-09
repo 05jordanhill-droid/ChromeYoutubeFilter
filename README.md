@@ -1,14 +1,18 @@
 Instructions for use:
+
     Install these:
+
         Node.js
         npm
         Chrome DevTools MCP
 
     Run these in the terminal:
+
         npm install @modelcontextprotocol/sdk
         npx chrome-devtools-mcp --autoConnect
 
     Run this in the terminal to run program:
+
         node chrome-youtube-filter.mjs
 
     When prompted in Chrome tab, click "allow" for connecting program to Chrome.
@@ -17,12 +21,14 @@ Instructions for use:
 
 
 Future work:
+
     Check that the current video captions are the same as the captions being worked with (if so, then rerun filter with new captions)
 
     Implement application shortcut for running program rather than installing all required things for program individual for easier use
 
 
 AI Assistance Citation:
+
     https://chatgpt.com/g/g-p-6af3f58b31d48191ae36d808d6c09a3c-profanity-filter-project/project
     https://share.google/aimode/AvuqPNb5mge8EaqCm
     https://share.google/aimode/oIqFT3j5h8v0MCaCb
