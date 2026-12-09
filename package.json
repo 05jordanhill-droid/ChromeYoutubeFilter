@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "chrome-devtools-mcp": "^1.15.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "chrome-remote-interface": "^0.34.0",
+    "ws": "^8.23.1"
+  }
+}
