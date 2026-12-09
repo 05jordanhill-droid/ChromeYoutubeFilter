@@ -10,12 +10,12 @@
 
 - Run these in the terminal:
 
-    npm install @modelcontextprotocol/sdk
-    npx chrome-devtools-mcp --autoConnect
+        npm install @modelcontextprotocol/sdk
+        npx chrome-devtools-mcp --autoConnect
 
 - Run this in the terminal to run program:
 
-    node chrome-youtube-filter.mjs
+        node chrome-youtube-filter.mjs
 
 - When prompted in Chrome tab, click "allow" for connecting program to Chrome.
 
