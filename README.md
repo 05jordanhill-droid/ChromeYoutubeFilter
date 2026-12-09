@@ -1,15 +1,20 @@
 ## Instructions for use:
 
 - Install these:
--- Node.js
--- npm
--- Chrome DevTools MCP
+
+    - Node.js
+
+    - npm
+
+    - Chrome DevTools MCP
 
 - Run these in the terminal:
+
     npm install @modelcontextprotocol/sdk
     npx chrome-devtools-mcp --autoConnect
 
 - Run this in the terminal to run program:
+
     node chrome-youtube-filter.mjs
 
 - When prompted in Chrome tab, click "allow" for connecting program to Chrome.
