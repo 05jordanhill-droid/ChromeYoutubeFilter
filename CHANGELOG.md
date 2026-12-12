@@ -1,5 +1,15 @@
 # Change log
 
+## 1.0.3 — Heck-family coverage
+
+Date: 2026-12-12  
+Status: Published on GitHub; awaiting user testing.
+
+- Added whole-word matches for the requested base and common inflected forms, including the “heckish” form.
+- Kept audio timing, mute behavior, caption masking, and video-navigation handling unchanged.
+- Pre-change recovery copy: `local pre-change recovery copy`
+- Version snapshot: `branch 1.0.3`
+
 ## 1.0.2 — Word-list coverage follow-up
 
 Date: 2026-12-12  

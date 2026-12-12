@@ -430,6 +430,7 @@ export class ChromeSupport {
                     /\b(?:god|lord)\s*damn(?:ed|it|nit)?\b/i,
                     /\b(?:god|lord)\s*dammit\b/i,
                     /\bh+[\W_]*e+[\W_]*l+[\W_]*l+[\W_]*i+[\W_]*s+[\W_]*h+(?:[\W_]*l+[\W_]*y+)?\b/i,
+                    /\bh+[\W_]*e+[\W_]*c+[\W_]*k+(?:[\W_]*(?:i+[\W_]*s+[\W_]*h+(?:[\W_]*l+[\W_]*y+)?|e+[\W_]*d+|i+[\W_]*n+[\W_]*g+|s+))?\b/i,
                     /\bh+[\W_]*e+[\W_]*l+[\W_]*l+[\W_]*(?:h+[\W_]*o+[\W_]*l+[\W_]*e+|b+[\W_]*o+[\W_]*u+[\W_]*n+[\W_]*d+|b+[\W_]*e+[\W_]*n+[\W_]*t+)\b/i,
                     // Common crude body-part slang and inflections. Whole-word
                     // boundaries avoid matching these strings inside other words.
