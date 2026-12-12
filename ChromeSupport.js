@@ -406,16 +406,14 @@ export class ChromeSupport {
                 }
 
                 const focusedProfanity = [
-                    /\bf+[\W_]*u+[\W_]*c+[\W_]*k+(?:[\W_]*i+[\W_]*n+[\W_]*g+)?\b/i,
+                    /\bf+[\W_]*u+[\W_]*c+[\W_]*k+(?:[\W_]*(?:i+[\W_]*n+[\W_]*g+|e+d+|e+r+s?|u+p+|f+a+[\W_]*c+e+))?\b/i,
                     /\bf+[\W_]*[*#@]+[\W_]*k+/i,
-                    /\bs+[\W_]*h+[\W_]*i+[\W_]*t+\b/i,
-                    /\bs+[\W_]*h+[\W_]*i+[\W_]*t+(?:[\W_]*t+[\W_]*i+[\W_]*n+[\W_]*g+)?\b/i,
-                    /\bb+[\W_]*i+[\W_]*t+[\W_]*c+[\W_]*h+\b/i,
+                    /\bs+[\W_]*h+[\W_]*i+[\W_]*t+(?:[\W_]*(?:t+[\W_]*i+[\W_]*n+[\W_]*g+|t+[\W_]*y+|e+r+|h+[\W_]*e+[\W_]*a+[\W_]*d+|s+[\W_]*h+[\W_]*o+[\W_]*w+))?\b/i,
+                    /\bb+[\W_]*i+[\W_]*t+[\W_]*c+[\W_]*h+(?:[\W_]*(?:e+s?|y+|i+[\W_]*e+[\W_]*s+[\W_]*t+|i+[\W_]*n+[\W_]*g+))?\b/i,
                     /\ba+[\W_]*s+[\W_]*s+\b/i,
                     /\ba+[\W_]*s+[\W_]*s+[\W_]*h+[\W_]*o+[\W_]*l+[\W_]*e+\b/i,
                     /\bd+[\W_]*i+[\W_]*c+[\W_]*k+\b/i,
-                    /\bp+[\W_]*i+[\W_]*s+[\W_]*s+\b/i,
-                    /\bc+[\W_]*r+[\W_]*a+[\W_]*p+\b/i,
+                    /\bp+[\W_]*i+[\W_]*s+[\W_]*s+(?:[\W_]*(?:e+d+|i+n+g+|e+r+|o+f+f+))?\b/i,
                     /\bb+[\W_]*a+[\W_]*s+[\W_]*t+[\W_]*a+[\W_]*r+[\W_]*d+\b/i,
                     /\bs+[\W_]*l+[\W_]*u+[\W_]*t+\b/i,
                     /\bw+[\W_]*h+[\W_]*o+[\W_]*r+[\W_]*e+\b/i,
@@ -427,6 +425,13 @@ export class ChromeSupport {
                     /\bd+[\W_]*u+[\W_]*m+[\W_]*b+[\W_]*[\s_-]*a+[\W_]*s+[\W_]*s+\b/i,
                     /\ba+[\W_]*s+[\W_]*e+[\W_]*s+\b/i,
                     /\bs+[\W_]*h+[\W_]*i+[\W_]*t+[\W_]*t+[\W_]*y+\b/i,
+                    /\b(?:damn(?:ed|it|nit)?|dammit)\b/i,
+                    /\b(?:god|lord)\s*damn(?:ed|it|nit)?\b/i,
+                    /\bh+[\W_]*e+[\W_]*l+[\W_]*l+[\W_]*i+[\W_]*s+[\W_]*h+(?:[\W_]*l+[\W_]*y+)?\b/i,
+                    // Common crude body-part slang and inflections. Whole-word
+                    // boundaries avoid matching these strings inside other words.
+                    /\b(?:boobs?|boobies|tits?|titties|puss(?:y|ies)|cocks?|nuts?|balls?|dongs?|schlongs?|peckers?|pricks?|twats?|clits?|butt(?:s|hole|holes)?|taints?)\b/i,
+                    /\b(?:jackasses?|smartasses?|asswipes?|asshats?|assclowns?|douchebags?)\b/i,
                     // Captions often mask the middle of a blocked term.
                     /\bh[\s*#@!$%_-]{2,}(?=\s|$|[.,!?])/i,
                     /\bh+[\W_]*e+[\W_]*l+[\W_]*l+\b/i,
@@ -459,7 +464,6 @@ export class ChromeSupport {
                     /\bd+[\W_]*i+[\W_]*c+[\W_]*k+\b/i,
                     /\bp+[\W_]*i+[\W_]*s+[\W_]*s+\b/i,
                     /\bp+[\W_]*i+[\W_]*s+[\W_]*s+[\W_]*e+[\W_]*d+\b/i,
-                    /\bc+[\W_]*r+[\W_]*a+[\W_]*p+\b/i,
                     /\bb+[\W_]*a+[\W_]*s+[\W_]*t+[\W_]*a+[\W_]*r+[\W_]*d+\b/i,
                     /\bs+[\W_]*l+[\W_]*u+[\W_]*t+\b/i,
                     /\bw+[\W_]*h+[\W_]*o+[\W_]*r+[\W_]*e+\b/i,

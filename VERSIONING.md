@@ -1,10 +1,9 @@
 # Versioning workflow
 
-- `main` is version `1.0.0`, the user-tested baseline. Keep it on the latest user-confirmed major version.
-- Major versions (`1.1`, `1.2`, etc.) require the user's personal confirmation and chosen version number before becoming `main`.
-- Minor patches (`1.0.1`, `1.0.2`, etc.) are published on branches with those exact names. Keep them separate from `main` until the user tests and confirms them.
-- Before each code change, save a dated local recovery snapshot. Never overwrite an existing snapshot.
-- Record every update and its effect in `CHANGELOG.md` and a version note. Keep those records in GitHub as well as locally so they survive chat compaction.
-- If the user gives no new direction, continue the last requested feature in incremental minor patches, then stop when that feature is built. Do not invent another feature scope.
-- Preserve the baseline and every numbered version. Use the latest working patch as the edit base, and restore a saved version if a change regresses behavior.
-- Publish only the requested version branches. Do not force-push or rewrite a published branch.
+- `ChromeYoutubeFilter-v1.0-2026-12-11` is the user-approved major recovery baseline. Keep it unchanged.
+- Before each code change, save a separate dated snapshot of the current working files. Never overwrite an existing snapshot.
+- Record every change in `CHANGELOG.md`, including what changed, what it affects, and its version/status.
+- Save minor changes as `1.0.1`, `1.0.2`, etc. Codex may assign and snapshot these without waiting for the user to name the patch version. Mark them as awaiting user testing until the user reports results.
+- Major versions (`1.1`, `1.2`, etc.) require the user's confirmation and chosen version number. Save a full source snapshot and release note for each confirmed major version.
+- Keep v1.0 and every numbered snapshot immutable. Use the latest working patch as the immediate editing base; use the latest user-confirmed major or patch snapshot as the recovery point when a regression occurs.
+- Do not commit changes unless they are certain not to break the current version, consistent with the user's standing instruction.
