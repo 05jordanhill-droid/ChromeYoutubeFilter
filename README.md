@@ -41,3 +41,9 @@
 - https://share.google/aimode/a76FbC1KQvzNZtPUH
 - https://share.google/aimode/ecD4mT4QUvYAD5d5J
 - https://share.google/aimode/yoGtu5sAsRE75Gcg8
+## Version branches
+
+- [1.0.0 — tested baseline (main)](https://github.com/3141benjamindavis/chrome-youtube-filter/tree/main)
+- [1.0.1 — word-list expansion](https://github.com/3141benjamindavis/chrome-youtube-filter/tree/1.0.1)
+- [1.0.2 — word-list coverage follow-up](https://github.com/3141benjamindavis/chrome-youtube-filter/tree/1.0.2)
+- [1.0.3 — heck-family coverage](https://github.com/3141benjamindavis/chrome-youtube-filter/tree/1.0.3)

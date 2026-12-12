@@ -13,7 +13,7 @@ async function main() {
         await chrome.Connect();
 
         // destroy any possible custom programs so as to not interfere with this one
-        chrome.ReloadTabs(["youtube"]);
+        await chrome.ReloadTabs(["youtube"]);
     
         while (true) {
             // track which tabs have been accounted for
