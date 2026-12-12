@@ -1,5 +1,19 @@
 # Change log
 
+## 1.0.2 — Word-list coverage follow-up
+
+Date: 2026-12-12  
+Status: Published on GitHub; awaiting user testing.
+
+- Expanded inflection coverage for the common blocked-term families, including plural and compound forms.
+- Replaced a prefix-only family match with a full-term match so masking covers the whole recognized term.
+- Added further whole-word matches for crude body-part slang.
+- Kept whole-word boundaries on new grouped terms to reduce substring matches.
+- Left audio timing, mute behavior, caption masking, and video-navigation handling unchanged.
+- Preserved the removal requested in 1.0.1.
+- Pre-change recovery copy: `local pre-change recovery copy`
+- Version snapshot: `branch 1.0.2`
+
 ## 1.0.1 — Word-list expansion
 
 Date: 2026-12-11  
